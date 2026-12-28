@@ -4,7 +4,6 @@ Standalone homebrew app for **Minecraft Bedrock 1.26.71** on Switch 1 (Atmosphè
 by **RT Forge**. It enables/disables Vibrant Visuals, exposes the individual
 Vibrant Visuals settings so you can tune performance, and controls render distance.
 
-No overlay and no dependency on BetterBedrock NX. All app files use separate paths.
 
 ## Controls
 
